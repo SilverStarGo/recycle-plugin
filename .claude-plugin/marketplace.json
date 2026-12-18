@@ -1,0 +1,14 @@
+{
+  "name": "recycle-plugin",
+  "owner": {
+    "name": "SilverStarGo"
+  },
+  "description": "분리수거 요일 알림 플러그인 장터",
+  "plugins": [
+    {
+      "name": "recycle-plugin",
+      "source": "./",
+      "description": "「오늘 뭐 버려?」: 지자체 사이트에서 오늘 배출 가능한 품목을 읽어 터미널과 카카오톡 나와의 채팅으로 알려 주는 플러그인"
+    }
+  ]
+}

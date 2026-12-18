@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "mcp__claude_ai_PlayMCP__KakaotalkChat-MemoChat",
+        "hooks": [
+          {
+            "type": "command",
+            "timeout": 15,
+            "command": "powershell -NoProfile -ExecutionPolicy RemoteSigned -File \"${CLAUDE_PLUGIN_ROOT}/hooks/check-kakao.ps1\""
+          }
+        ]
+      }
+    ]
+  }
+}
