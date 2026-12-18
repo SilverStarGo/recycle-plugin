@@ -1,7 +1,7 @@
 {
   "name": "recycle-plugin",
   "description": "「오늘 뭐 버려?」라고 하면 지역의 지자체 사이트에서 오늘 배출 가능한 품목과 시간을 읽어 터미널에 보여 주고 카카오톡 나와의 채팅으로 보내 주는 플러그인",
-  "version": "1.1.0",
+  "version": "1.2.1",
   "author": {
     "name": "SilverStarGo"
   }
